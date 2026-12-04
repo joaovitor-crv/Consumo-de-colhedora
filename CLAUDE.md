@@ -52,3 +52,4 @@ python3 gerar/gerar_relatorio.py --pdf <INDICADOR.pdf> --monit <MONIT1.csv> [<MO
 - Mudanças de visual vão em `gerar/modelo.html`; os dados entram em `__DADOS__`.
 - Mudanças de cálculo vão em `gerar/gerar_relatorio.py`.
 - Depois de mudar qualquer um dos dois, regenere o `index.html`, confira a página no navegador e faça commit e push.
+- Central COA (04/12/2026): o relatório também aparece na Central COA, menu Consumo. Depois de gerar e fazer push aqui, rode `python3 consumo/sincronizar.py colhedoras` dentro de `registro-de-molhagem` e faça commit e push lá (pasta `consumo/colhedoras/`).
