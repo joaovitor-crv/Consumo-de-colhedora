@@ -1,6 +1,12 @@
 // Gerado por gerar/gerar_relatorio.py: semanas disponíveis no seletor do topo (mais recente primeiro).
 window.SEMANAS = [
  {
+  "arq": "semana-2026-11-30_2026-12-06.html",
+  "ini": "2026-11-30",
+  "fim": "2026-12-06",
+  "rotulo": "30/11/2026 a 06/12/2026"
+ },
+ {
   "arq": "semana-2026-11-23_2026-11-29.html",
   "ini": "2026-11-23",
   "fim": "2026-11-29",

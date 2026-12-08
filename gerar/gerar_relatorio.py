@@ -122,6 +122,9 @@ def ler_monit(arquivos, frentes, ini, fim):
             for r in csv.DictReader(fh, delimiter=";"):
                 if r["Grupo"].strip() not in nomes:
                     continue
+                # a exportação pode trazer transbordos da frente (ex.: 62250, 62254, 62256 em 30/11–06/12/2026)
+                if (r.get("Tipo de Equipamento") or "COLHEDORA").strip().upper() != "COLHEDORA":
+                    continue
                 t = datetime.strptime(r["Data/Hora"], "%d/%m/%Y %H:%M:%S")
                 if not (d0 <= t < d1):
                     continue

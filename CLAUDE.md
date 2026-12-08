@@ -15,6 +15,7 @@ python3 gerar/gerar_relatorio.py --pdf <INDICADOR.pdf> --monit <MONIT1.csv> [<MO
 - PDF com colunas SEMANA / MÊS / SAFRA: a última é a safra, então use `--coluna 1` para pegar a semana (10/11/2026).
 - Sem coluna da semana anterior no PDF (ex.: `--coluna 1`), a comparação vem da página `semana-*.html` já gerada que termina na véspera (consumo, motor ocioso e RPM) (16/11/2026).
 - Semana 09–15/11/2026: o indicador de 16/11 trazia 62503 com 361,3 h; o de 17/11 06:57 já veio certo (75,9 h) e é o usado, sem `--horas`.
+- Monit (08/12/2026): só entram as leituras com "Tipo de Equipamento" = COLHEDORA. A exportação de 30/11–06/12/2026 veio com transbordos das frentes (62250, 62254, 62256), que ficam de fora.
 - Frentes padrão: 1, 2, 3, 5 e 6 (frentes 5 e 6 incluídas a pedido do usuário em 28/10/2026).
 
 ## Padrão aprovado pelo usuário (28/10/2026)
